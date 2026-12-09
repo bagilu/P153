@@ -1,0 +1,2 @@
+# P153 V0.1.1 — SDS v4.0 review
+Three languages and separate explanatory homepage approved. SVG interim hero; JPG pending. SDG 4 educational relevance; official icon pending verified P101 asset. WCAG 2.2 AA target only; keyboard/contrast/browser audit pending. OER not claimed: license not approved. SBI-SC not claimed: audit incomplete. No project database or Auth. P101 analytics loader installed; central registration and end-to-end check pending. No new license granted. No full browser test performed.
